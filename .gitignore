@@ -1,0 +1,17 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.ltx
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.ip_user_files/
+
+# Backup files
+*_backup.*
+*.bak
+*.tmp
